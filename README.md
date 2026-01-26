@@ -8,8 +8,8 @@
 
 ## Contacto
 
-[![🌐 Portfólio](https://img.shields.io/badge/Portfólio-Visitar-1E90FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://inova.co.ao/nicola)
-[![📄 CV](https://img.shields.io/badge/CV-Baixar-2ea44f?style=for-the-badge&logo=readme&logoColor=white)](https://inova.co.ao/nicola/cv.pdf)
+<!--[![🌐 Portfólio](https://img.shields.io/badge/Portfólio-Visitar-1E90FF?style=for-the-badge&logo=google-chrome&logoColor=white)](https://inova.co.ao/nicola)
+[![📄 CV](https://img.shields.io/badge/CV-Baixar-2ea44f?style=for-the-badge&logo=readme&logoColor=white)](https://inova.co.ao/nicola/cv.pdf)-->
 
 [![✉️ Email](https://img.shields.io/badge/Email-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nicosdiogo@gmail.com)
 [![💼 LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicolajoao)
@@ -18,7 +18,7 @@
 
 ---
 
-##  Tecnologias & Ferramentas
+<!-- ##  Tecnologias & Ferramentas -->
 <!--
 <p align="left">
   <img alt="HTML" title="HTML5" width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"/>
